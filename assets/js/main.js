@@ -227,3 +227,65 @@
   document.addEventListener('scroll', navmenuScrollspy);
 
 })();
+
+/**
+ * Contact form: send via Web3Forms in the background, show status, clear inputs on success
+ */
+(function() {
+  "use strict";
+
+  const form = document.querySelector('.php-email-form');
+  if (!form) return;
+
+  const loading = form.querySelector('.loading');
+  const errorBox = form.querySelector('.error-message');
+  const sentBox = form.querySelector('.sent-message');
+
+  function hideAll() {
+    loading.style.display = 'none';
+    errorBox.style.display = 'none';
+    sentBox.style.display = 'none';
+  }
+
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    hideAll();
+
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    loading.style.display = 'block';
+    const submitBtn = form.querySelector('button[type="submit"]');
+    submitBtn.disabled = true;
+
+    try {
+      const data = Object.fromEntries(new FormData(form).entries());
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(data)
+      });
+      const result = await response.json();
+
+      loading.style.display = 'none';
+      if (response.ok && result.success) {
+        sentBox.style.display = 'block';
+        form.reset();
+      } else {
+        errorBox.textContent = result.message || 'Something went wrong. Please try again.';
+        errorBox.style.display = 'block';
+      }
+    } catch (err) {
+      loading.style.display = 'none';
+      errorBox.textContent = 'Network error. Please check your connection and try again.';
+      errorBox.style.display = 'block';
+    } finally {
+      submitBtn.disabled = false;
+    }
+  });
+})();
