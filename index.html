@@ -281,7 +281,7 @@
 
           <div class="col-lg-7">
             <!-- Web3Forms delivers messages to the inbox. Access key is public by design. -->
-            <form action="https://api.web3forms.com/submit" method="POST" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+            <form action="https://api.web3forms.com/submit" method="POST" class="php-email-form" novalidate data-aos="fade-up" data-aos-delay="200">
               <input type="hidden" name="access_key" value="c8c6b4da-c8f5-4e54-8606-ba94483eb55f">
               <input type="hidden" name="subject" value="New message from portfolio">
               <input type="hidden" name="from_name" value="Portfolio">
@@ -308,6 +308,9 @@
                 </div>
 
               </div>
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your message has been sent. Thank you!</div>
             </form>
           </div>
 
