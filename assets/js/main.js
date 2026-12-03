@@ -175,6 +175,14 @@
       return;
     }
 
+    // Honeypot: real visitors never fill the hidden "fax_number" field.
+    // If it has a value, pretend the message was sent but don't send it.
+    if (form.elements['fax_number'] && form.elements['fax_number'].value.trim() !== '') {
+      sentBox.style.display = 'block';
+      form.reset();
+      return;
+    }
+
     loading.style.display = 'block';
     const submitBtn = form.querySelector('button[type="submit"]');
     submitBtn.disabled = true;
