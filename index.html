@@ -6,23 +6,47 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Ahmed Mosaad | Front-End Developer</title>
   <meta name="description" content="Ahmed Mosaad, front-end developer based in Badr City, Cairo. HTML, CSS, JavaScript, Bootstrap and React.">
+  <meta name="author" content="Ahmed Mosaad">
+  <meta name="theme-color" content="#040b14">
+  <link rel="canonical" href="https://ahmedmassad.github.io/Portfolio-Ahmed-/">
+
+  <!-- Social previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ahmed Mosaad">
+  <meta property="og:title" content="Ahmed Mosaad | Front-End Developer">
+  <meta property="og:description" content="Front-end developer based in Badr City, Cairo. HTML, CSS, JavaScript, Bootstrap and React.">
+  <meta property="og:url" content="https://ahmedmassad.github.io/Portfolio-Ahmed-/">
+  <meta property="og:image" content="https://ahmedmassad.github.io/Portfolio-Ahmed-/assets/img/my-profile-img.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ahmed Mosaad | Front-End Developer">
+  <meta name="twitter:description" content="Front-end developer based in Badr City, Cairo.">
+  <meta name="twitter:image" content="https://ahmedmassad.github.io/Portfolio-Ahmed-/assets/img/my-profile-img.jpg">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Mosaad",
+    "jobTitle": "Front-End Developer",
+    "url": "https://ahmedmassad.github.io/Portfolio-Ahmed-/",
+    "image": "https://ahmedmassad.github.io/Portfolio-Ahmed-/assets/img/my-profile-img.jpg",
+    "email": "mailto:az2006285@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Badr City", "addressRegion": "Cairo", "addressCountry": "EG" },
+    "alumniOf": "Higher Cairo Institute",
+    "knowsAbout": ["HTML", "CSS", "JavaScript", "Bootstrap", "React", "Material UI", "Tailwind CSS", "React Query"],
+    "sameAs": ["https://github.com/ahmedmassad"]
+  }
+  </script>
 
   <!-- Favicons -->
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect">
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
+  <!-- Preload the body font, then one bundled stylesheet (fonts, Bootstrap, icons, AOS, main) -->
+  <link href="assets/fonts/roboto-latin-400-normal.woff2" rel="preload" as="font" type="font/woff2" crossorigin>
+  <link href="assets/css/bundle.css" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: iPortfolio
@@ -35,10 +59,10 @@
 <body class="index-page">
 
   <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
+    <button type="button" class="header-toggle d-xl-none bi bi-list" aria-label="Open menu" aria-controls="navmenu" aria-expanded="false"></button>
 
     <div class="profile-img">
-      <img src="assets/img/my-profile-img.jpg" alt="Ahmed Mosaad" class="img-fluid rounded-circle" width="480" height="480" fetchpriority="high">
+      <img src="assets/img/my-profile-240.webp" srcset="assets/img/my-profile-240.webp 240w, assets/img/my-profile-400.webp 400w" sizes="120px" alt="Ahmed Mosaad" class="img-fluid rounded-circle" width="240" height="240" loading="lazy">
     </div>
 
     <a href="#hero" class="logo d-flex align-items-center justify-content-center">
@@ -67,7 +91,7 @@
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
 
-      <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in" class="" width="480" height="480">
+      <img src="assets/img/hero-bg.webp" alt="" data-aos="fade-in" class="" width="480" height="480">
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <h2>Ahmed Mosaad</h2>
@@ -87,7 +111,7 @@
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="row gy-4 justify-content-center">
           <div class="col-lg-4">
-            <img src="assets/img/my-profile-img.jpg" class="img-fluid" alt="Ahmed Mosaad" width="480" height="480" loading="lazy">
+            <img src="assets/img/my-profile-400.webp" srcset="assets/img/my-profile-400.webp 400w, assets/img/my-profile-240.webp 240w" sizes="(min-width: 992px) 33vw, 80vw" class="img-fluid" alt="Ahmed Mosaad" width="400" height="400" loading="lazy">
           </div>
           <div class="col-lg-8 content">
             <h2>Front-End Developer</h2>
@@ -133,7 +157,7 @@
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="100">
             <div class="icon flex-shrink-0"><img src="assets/img/skills/html5.svg" alt="" width="26" height="26" loading="lazy"></div>
             <div>
-              <h4 class="title">HTML</h4>
+              <h3 class="title">HTML</h3>
               <p class="description">Page structure and semantic markup</p>
             </div>
           </div>
@@ -141,7 +165,7 @@
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
             <div class="icon flex-shrink-0"><img src="assets/img/skills/css3.svg" alt="" width="26" height="26" loading="lazy"></div>
             <div>
-              <h4 class="title">CSS</h4>
+              <h3 class="title">CSS</h3>
               <p class="description">Styling, layout and responsive design</p>
             </div>
           </div>
@@ -149,7 +173,7 @@
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
             <div class="icon flex-shrink-0"><img src="assets/img/skills/javascript.svg" alt="" width="26" height="26" loading="lazy"></div>
             <div>
-              <h4 class="title">JavaScript</h4>
+              <h3 class="title">JavaScript</h3>
               <p class="description">Interactivity and application logic</p>
             </div>
           </div>
@@ -157,7 +181,7 @@
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="400">
             <div class="icon flex-shrink-0"><img src="assets/img/skills/bootstrap.svg" alt="" width="26" height="26" loading="lazy"></div>
             <div>
-              <h4 class="title">Bootstrap</h4>
+              <h3 class="title">Bootstrap</h3>
               <p class="description">Responsive UI framework</p>
             </div>
           </div>
@@ -165,7 +189,7 @@
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
             <div class="icon flex-shrink-0"><img src="assets/img/skills/react.svg" alt="" width="26" height="26" loading="lazy"></div>
             <div>
-              <h4 class="title">React</h4>
+              <h3 class="title">React</h3>
               <p class="description">Component-based interfaces</p>
             </div>
           </div>
@@ -173,7 +197,7 @@
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="600">
             <div class="icon flex-shrink-0"><img src="assets/img/skills/tailwindcss.svg" alt="" width="26" height="26" loading="lazy"></div>
             <div>
-              <h4 class="title">Tailwind CSS</h4>
+              <h3 class="title">Tailwind CSS</h3>
               <p class="description">Utility-first styling and responsive layouts</p>
             </div>
           </div>
@@ -181,7 +205,7 @@
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="700">
             <div class="icon flex-shrink-0"><img src="assets/img/skills/mui.svg" alt="" width="26" height="26" loading="lazy"></div>
             <div>
-              <h4 class="title">Material UI</h4>
+              <h3 class="title">Material UI</h3>
               <p class="description">React component library with Material Design</p>
             </div>
           </div>
@@ -189,7 +213,7 @@
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="800">
             <div class="icon flex-shrink-0"><img src="assets/img/skills/reactquery.svg" alt="" width="26" height="26" loading="lazy"></div>
             <div>
-              <h4 class="title">React Query</h4>
+              <h3 class="title">React Query</h3>
               <p class="description">Server state fetching, caching and syncing</p>
             </div>
           </div>
@@ -197,7 +221,7 @@
           <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="900">
             <div class="icon flex-shrink-0"><img src="assets/img/skills/jsonwebtokens.svg" alt="" width="26" height="26" loading="lazy"></div>
             <div>
-              <h4 class="title">JWT</h4>
+              <h3 class="title">JWT</h3>
               <p class="description">Token-based authentication and route protection</p>
             </div>
           </div>
@@ -206,7 +230,7 @@
       </div>
 
 
-      <div class="marquee" aria-label="Tools I work with">
+      <div class="marquee" aria-hidden="true">
         <div class="marquee-track">
           <div class="marquee-item"><img src="assets/img/skills/color/html5.svg" alt="" width="24" height="24" loading="lazy"><span>HTML</span></div>
           <div class="marquee-item"><img src="assets/img/skills/color/css3.svg" alt="" width="24" height="24" loading="lazy"><span>CSS</span></div>
@@ -244,10 +268,10 @@
           <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="100">
             <article class="project-card">
               <div class="project-img">
-                <img src="assets/img/projects/quran-radio.jpg" alt="Screenshot of Holy Quran Radio" width="1080" height="2193" loading="lazy">
+                <img src="assets/img/projects/quran-radio.webp" srcset="assets/img/projects/quran-radio-480.webp 480w, assets/img/projects/quran-radio.webp 960w" sizes="(min-width: 992px) 560px, (min-width: 768px) 50vw, 100vw" alt="Screenshot of Holy Quran Radio" width="960" height="600" loading="lazy">
               </div>
               <div class="project-body">
-                <h4>Holy Quran Radio</h4>
+                <h3>Holy Quran Radio</h3>
                 <p>Listen to 87 Quran radio stations from around the world, with translations of the Quran in multiple languages.</p>
                 <div class="project-actions">
                 <a class="project-btn project-btn-primary" href="https://ahmedmassad.github.io/alquran-alkarim-misr/" target="_blank" rel="noopener noreferrer">Open site <i class="bi bi-box-arrow-up-right"></i></a>
@@ -259,10 +283,10 @@
           <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <article class="project-card">
               <div class="project-img">
-                <img src="assets/img/projects/weather.jpg" alt="Screenshot of Weather App" width="1080" height="1132" loading="lazy">
+                <img src="assets/img/projects/weather.webp" srcset="assets/img/projects/weather-480.webp 480w, assets/img/projects/weather.webp 960w" sizes="(min-width: 992px) 560px, (min-width: 768px) 50vw, 100vw" alt="Screenshot of Weather App" width="960" height="600" loading="lazy">
               </div>
               <div class="project-body">
-                <h4>Weather App</h4>
+                <h3>Weather App</h3>
                 <p>Check current weather conditions and learn why they matter.</p>
                 <div class="project-actions">
                 <a class="project-btn project-btn-primary" href="https://ahmedmassad.github.io/Weather/" target="_blank" rel="noopener noreferrer">Open site <i class="bi bi-box-arrow-up-right"></i></a>
@@ -274,10 +298,10 @@
           <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <article class="project-card">
               <div class="project-img">
-                <img src="assets/img/projects/smart-login.jpg" alt="Screenshot of Smart Login System" width="1080" height="872" loading="lazy">
+                <img src="assets/img/projects/smart-login.webp" srcset="assets/img/projects/smart-login-480.webp 480w, assets/img/projects/smart-login.webp 960w" sizes="(min-width: 992px) 560px, (min-width: 768px) 50vw, 100vw" alt="Screenshot of Smart Login System" width="960" height="600" loading="lazy">
               </div>
               <div class="project-body">
-                <h4>Smart Login System</h4>
+                <h3>Smart Login System</h3>
                 <p>A simple login page that saves user data to Local Storage and retrieves it.</p>
                 <div class="project-actions">
                 <a class="project-btn project-btn-primary" href="https://ahmedmassad.github.io/Smart-Login-System/" target="_blank" rel="noopener noreferrer">Open site <i class="bi bi-box-arrow-up-right"></i></a>
@@ -289,10 +313,10 @@
           <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
             <article class="project-card">
               <div class="project-img">
-                <img src="assets/img/projects/finance-dashboard.jpg" alt="Screenshot of Finance & Goals Dashboard" width="1080" height="1206" loading="lazy">
+                <img src="assets/img/projects/finance-dashboard.webp" srcset="assets/img/projects/finance-dashboard-480.webp 480w, assets/img/projects/finance-dashboard.webp 960w" sizes="(min-width: 992px) 560px, (min-width: 768px) 50vw, 100vw" alt="Screenshot of Finance & Goals Dashboard" width="960" height="600" loading="lazy">
               </div>
               <div class="project-body">
-                <h4>Finance & Goals Dashboard</h4>
+                <h3>Finance & Goals Dashboard</h3>
                 <p>Track accounts, monthly spending by category, savings goals and tasks in one place, with Classic and Modern layouts.</p>
                 <div class="project-actions">
                 <a class="project-btn project-btn-primary" href="https://ahmedmassad.github.io/dashboard/" target="_blank" rel="noopener noreferrer">Open site <i class="bi bi-box-arrow-up-right"></i></a>
@@ -304,7 +328,7 @@
           <div class="col-12" data-aos="fade-up" data-aos-delay="500">
             <article class="project-card project-card-github">
               <div class="project-body">
-                <h4><i class="bi bi-github"></i> More on GitHub</h4>
+                <h3><i class="bi bi-github"></i> More on GitHub</h3>
                 <p>All my repositories and code: github.com/ahmedmassad</p>
                 <div class="project-actions">
                   <a class="project-btn project-btn-primary" href="https://github.com/ahmedmassad?tab=repositories" target="_blank" rel="noopener noreferrer">View repositories <i class="bi bi-box-arrow-up-right"></i></a>
@@ -370,19 +394,19 @@
               <div class="row gy-4">
 
                 <div class="col-md-6">
-                  <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" aria-label="Your name" autocomplete="name" required>
                 </div>
 
                 <div class="col-md-6">
-                  <input type="email" class="form-control" name="email" placeholder="Your Email" required>
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" aria-label="Your email" autocomplete="email" required>
                 </div>
 
                 <div class="col-md-12">
-                  <input type="text" class="form-control" name="subject_line" placeholder="Subject" required>
+                  <input type="text" class="form-control" name="subject_line" placeholder="Subject" aria-label="Subject" required>
                 </div>
 
                 <div class="col-md-12">
-                  <textarea class="form-control" name="message" rows="10" placeholder="Message" required></textarea>
+                  <textarea class="form-control" name="message" rows="10" placeholder="Message" aria-label="Your message" required></textarea>
                 </div>
 
                 <div class="col-md-12 text-center">
@@ -414,7 +438,7 @@
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
   <!-- Preloader -->
   <div id="preloader"></div>
